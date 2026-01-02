@@ -29,9 +29,12 @@
 
 ## Constitution Check
 
-*GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
+*GATE: Must pass before continuing. Re-check after design.*
 
-[Gates determined based on constitution file]
+- [ ] **Spec-Driven Development**: Does this plan originate from an approved `/sp.specify` artifact?
+- [ ] **Traceability**: Is there a clear path to generating a PHR for every interaction in this plan?
+- [ ] **Judge-Centric Design**: Does the proposed feature directly support the hackathon rubric and improve the CLI's presentation?
+- [ ] **Technical Constraints**: Does the plan adhere to Python 3.12+, in-memory storage, and `argparse`?
 
 ## Project Structure
 

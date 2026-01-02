@@ -7,6 +7,9 @@
 
 ## User Scenarios & Testing *(mandatory)*
 
+> **Constitutional Alignment Note:**
+> Per the project constitution, ensure all user stories and priorities are evaluated through the lens of **Judge-Centric Design**. Will this feature impress a hackathon judge and improve the CLI's presentation?
+
 <!--
   IMPORTANT: User stories should be PRIORITIZED as user journeys ordered by importance.
   Each user story/journey must be INDEPENDENTLY TESTABLE - meaning if you implement just ONE of them,
@@ -76,6 +79,9 @@
 - How does system handle [error scenario]?
 
 ## Requirements *(mandatory)*
+
+> **Constitutional Alignment Note:**
+> All requirements must adhere to the project's **Technical Constraints** (Python 3.12+, in-memory storage, `argparse`).
 
 <!--
   ACTION REQUIRED: The content in this section represents placeholders.
